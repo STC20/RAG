@@ -1,0 +1,1 @@
+Built a Retrieval-Augmented Generation (RAG) chatbot for WCAG 2.2 accessibility guidance using Python, FastAPI, LangChain, ChromaDB, Ollama (Llama 3.1 + Nomic Embeddings), and a Next.js/React frontend. Implemented sitemap-based crawling, section-aware document ingestion, semantic search, and AI-powered question answering over W3C accessibility standards.
